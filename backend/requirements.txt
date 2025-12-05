@@ -1,0 +1,25 @@
+# NetFinder Backend Dependencies
+
+# Core Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Async Support
+websockets>=12.0
+asyncio>=3.4.3
+
+# XML Parsing
+xmltodict>=0.13.0
+
+# Network Utilities
+python-nmap>=0.7.1
+
+# Development & Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0
+
+# Optional: Type checking
+mypy>=1.7.0

@@ -1,0 +1,62 @@
+# macOS
+.DS_Store
+
+# Node / Frontend
+node_modules/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+**/dist/
+**/.vite/
+**/.tmp/
+*.tsbuildinfo
+
+# Vite
+.vite
+
+# TypeScript
+**/*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+backend/venv/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage*
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+**/build/
+
+# SBOM/Generated assets
+*.sbom.json
+
+# Misc
+*.swp
+*.swo
+
